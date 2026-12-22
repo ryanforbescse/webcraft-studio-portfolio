@@ -72,7 +72,7 @@ export default function Home() {
             <a href="#services">Services</a>
             <a href="#about">About</a>
             <a href="#contact" className="nav-contact">
-              Contact Us.<span>↗</span>
+              Contact Us <span>↗</span>
             </a>
           </nav>
         </div>
@@ -103,7 +103,7 @@ export default function Home() {
                 Explore Our Work <span>↗</span>
               </a>
               <a href="#contact" className="button-secondary">
-                Discuss a Project
+                Contact Us
               </a>
             </div>
           </Reveal>
