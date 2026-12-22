@@ -13,7 +13,6 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://example.com"),
   title: {
     default: "Webcraft Studio | Web Design & Development",
     template: "%s | Webcraft Studio",
