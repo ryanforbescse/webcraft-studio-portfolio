@@ -14,7 +14,7 @@ export default function ContactActions() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Discuss Your Project <span>↗</span>
+          Contact Us <span>↗</span>
         </a>
       ) : (
         <span className="button-primary contact-disabled">
