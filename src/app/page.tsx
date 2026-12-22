@@ -102,8 +102,16 @@ export default function Home() {
               <a href="#work" className="button-primary">
                 Explore Our Work <span>↗</span>
               </a>
-              <a href="#contact" className="button-secondary">
-                Contact Us
+
+              <a
+                href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(
+                  "Hello, I came across your website and would like to discuss a project.",
+                )}`}
+                className="button-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Contact Us <span>↗</span>
               </a>
             </div>
           </Reveal>
