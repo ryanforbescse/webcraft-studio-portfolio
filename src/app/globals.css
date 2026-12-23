@@ -1,14 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root {
-  --background: #11110f;
-  --surface: #191916;
-  --surface-light: #22221e;
-  --text: #f3f0e8;
-  --muted: #a5a197;
-  --gold: #c4a875;
-  --gold-light: #ddc79e;
-  --border: rgba(221, 199, 158, 0.18);
+  --background: #080808;
+  --surface: #111111;
+  --surface-light: #191919;
+  --text: #f5f5f5;
+  --muted: #a0a0a0;
+  --gold: #ff6500;
+  --gold-light: #ff7a1a;
+  --border: rgba(255, 101, 0, 0.18);
   --max-width: 1180px;
 }
 
@@ -97,7 +97,7 @@ textarea {
 
 .button-primary {
   background: var(--gold);
-  color: #171611;
+  color: #080808;
 }
 
 .button-primary:hover {
@@ -121,8 +121,8 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(17, 17, 15, 0.94);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(8, 8, 8, 0.94);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
   backdrop-filter: blur(18px);
 }
 
@@ -151,7 +151,7 @@ textarea {
 }
 
 .nav-links > a {
-  color: #c6c2b9;
+  color: #c6c6c6;
   font-size: 12px;
   transition: color 0.2s ease;
 }
@@ -179,10 +179,10 @@ textarea {
   background:
     radial-gradient(
       ellipse at 80% 40%,
-      rgba(196, 168, 117, 0.09),
+      rgba(255, 101, 0, 0.11),
       transparent 42%
     ),
-    linear-gradient(120deg, #11110f 45%, #171610 100%);
+    linear-gradient(120deg, #080808 45%, #101010 100%);
 }
 
 .hero::after {
@@ -191,7 +191,7 @@ textarea {
   right: -130px;
   width: 550px;
   height: 550px;
-  border: 1px solid rgba(196, 168, 117, 0.09);
+  border: 1px solid rgba(255, 101, 0, 0.13);
   border-radius: 50%;
   content: "";
   pointer-events: none;
@@ -239,7 +239,7 @@ textarea {
   margin-top: 100px;
   padding-top: 22px;
   border-top: 1px solid var(--border);
-  color: #89857c;
+  color: #898989;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -248,7 +248,7 @@ textarea {
 /* INTRO STRIP */
 
 .intro-strip {
-  background: #1b1a16;
+  background: #111111;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -263,7 +263,7 @@ textarea {
 
 .intro-inner p {
   max-width: 760px;
-  color: #d0cbc0;
+  color: #dedede;
   font-family: "Manrope", sans-serif;
   font-size: 18px;
   font-weight: 500;
@@ -297,7 +297,7 @@ textarea {
 }
 
 .project-card:hover {
-  background: rgba(255, 255, 255, 0.018);
+  background: rgba(255, 255, 255, 0.025);
 }
 
 .project-number {
@@ -340,7 +340,7 @@ textarea {
 .project-tags span {
   padding: 6px 11px;
   border: 1px solid var(--border);
-  color: #c5c0b5;
+  color: #c5c5c5;
   font-size: 10px;
 }
 
@@ -349,7 +349,7 @@ textarea {
   align-items: center;
   gap: 20px;
   padding-top: 5px;
-  color: #88847a;
+  color: #888888;
   font-size: 9px;
   letter-spacing: 1px;
   white-space: nowrap;
@@ -363,7 +363,7 @@ textarea {
 /* SERVICES */
 
 .services-section {
-  background: #191916;
+  background: #111111;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -384,7 +384,7 @@ textarea {
   flex-direction: column;
   align-items: flex-start;
   padding: 35px 30px;
-  background: #191916;
+  background: #111111;
 }
 
 .service-number {
@@ -441,10 +441,10 @@ textarea {
   background:
     radial-gradient(
       ellipse at 50% 100%,
-      rgba(196, 168, 117, 0.12),
+      rgba(255, 101, 0, 0.13),
       transparent 55%
     ),
-    #1b1a16;
+    #101010;
   border-top: 1px solid var(--border);
   text-align: center;
 }
@@ -473,7 +473,7 @@ textarea {
 .contact-note {
   display: block;
   margin-top: 15px;
-  color: #827e73;
+  color: #828282;
   font-size: 10px;
 }
 
@@ -482,7 +482,7 @@ textarea {
 .site-footer {
   padding: 28px 0;
   border-top: 1px solid var(--border);
-  background: #11110f;
+  background: #080808;
 }
 
 .footer-inner {
@@ -494,7 +494,7 @@ textarea {
 
 .footer-inner p,
 .footer-inner > span {
-  color: #8f8b81;
+  color: #8f8f8f;
   font-size: 10px;
 }
 
@@ -672,7 +672,7 @@ textarea {
 .marquee {
   overflow: hidden;
   padding: 23px 0;
-  background: #201e18;
+  background: #111111;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -688,7 +688,7 @@ textarea {
   align-items: center;
   gap: 28px;
   padding-right: 28px;
-  color: #d4cbb7;
+  color: #dedede;
   font-family: "Manrope", sans-serif;
   font-size: 12px;
   font-weight: 600;
@@ -741,7 +741,7 @@ textarea {
 }
 
 .service-card:hover {
-  background: #211f19;
+  background: #191919;
 }
 
 .service-line {
