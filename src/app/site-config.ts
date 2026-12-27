@@ -10,8 +10,8 @@ export const siteConfig = {
   whatsapp: "+971522103556",
   domain: "",
   projects: {
-    ceylonSpice: "",
-    veyora: "",
-    globalTrade: "",
+    ceylonSpice: "https://ceylon-spice-co-git-main-ryans-projects-824abf8e.vercel.app",
+    veyora: "https://veyora-chi.vercel.app/",
+    globalTrade: "https://global-trade-network-seven.vercel.app/",
   },
 };
