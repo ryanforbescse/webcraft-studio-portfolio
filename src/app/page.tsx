@@ -35,6 +35,26 @@ const projects = [
     url: siteConfig.projects.globalTrade,
     status: "INDEPENDENT PROJECT",
   },
+  {
+    number: "04",
+    category: "PROPERTY MAINTENANCE · NEXT.JS",
+    name: "CoolFix Maintenance",
+    description:
+      "A professional property maintenance website for Dubai, featuring service information, service areas and direct WhatsApp enquiries.",
+    tags: ["Next.js", "Business Website", "WhatsApp"],
+    url: "https://coolfix-maintenance.vercel.app/",
+    status: "WEBSITE DEMO",
+  },
+  {
+    number: "05",
+    category: "BEAUTY & WELLNESS · NEXT.JS",
+    name: "Maison Elara",
+    description:
+      "A luxury salon website featuring an editorial visual experience, service presentations and elegant beauty-focused photography.",
+    tags: ["Next.js", "Luxury Design", "Salon Website"],
+    url: "https://maison-elara-ten.vercel.app/",
+    status: "WEBSITE DEMO",
+  },
 ];
 
 const services = [
