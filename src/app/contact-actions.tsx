@@ -8,7 +8,7 @@ export default function ContactActions() {
       {whatsappNumber ? (
         <a
           href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-            "Hello, I came across Webcraft Studio and would like to discuss a website project.",
+            "Hello, I came across HEXODES and would like to discuss a website project.",
           )}`}
           className="button-primary"
           target="_blank"

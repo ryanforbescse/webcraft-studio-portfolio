@@ -84,7 +84,7 @@ export default function Home() {
       <header className="site-header">
         <div className="container nav-inner">
           <a href="#home" className="brand">
-            WEBCRAFT<span>.</span>
+            <img src="/logos/hexodes-logo.svg" alt="HEXODES Digital Studio" />
           </a>
 
           <nav className="nav-links">
@@ -272,18 +272,20 @@ export default function Home() {
           <Reveal delay={150}>
             <div className="about-copy">
               <p>
-                Webcraft Studio is an independent digital development practice
-                founded by {siteConfig.owner}, based in {siteConfig.location}.
+                HEXODES is an independent digital studio founded by{" "}
+                {siteConfig.owner}, based in {siteConfig.location}.
               </p>
               <p>
                 With a background in business operations, logistics, FMCG
                 distribution and e-commerce, I understand the practical
-                challenges businesses face.
+                challenges businesses face and the importance of technology that
+                delivers real value.
               </p>
               <p>
-                I bring that experience into website design and development,
-                combining modern web technologies with AI-assisted development
-                workflows to create useful digital experiences.
+                At HEXODES, creative thinking meets intelligent technology. I
+                combine modern web technologies with AI-assisted development
+                workflows to build high-performance websites and digital
+                experiences designed to help businesses grow.
               </p>
             </div>
           </Reveal>
@@ -311,7 +313,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <a href="#home" className="brand">
-            WEBCRAFT<span>.</span>
+            <img src="/logos/hexodes-logo.svg" alt="HEXODES Digital Studio" />
           </a>
           <p>Independent Digital Studio · {siteConfig.location}</p>
           <span>

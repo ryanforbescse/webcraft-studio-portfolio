@@ -134,16 +134,15 @@ textarea {
 }
 
 .brand {
-  font-family: "Manrope", sans-serif;
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
 }
 
-.brand span {
-  color: var(--gold);
+.brand img {
+  display: block;
+  width: 180px;
+  height: auto;
 }
-
 .nav-links {
   display: flex;
   align-items: center;

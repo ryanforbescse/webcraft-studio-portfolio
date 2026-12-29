@@ -14,33 +14,35 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Webcraft Studio | Web Design & Development",
-    template: "%s | Webcraft Studio",
+    default: "HEXODES | Digital Experiences. Built to Perform.",
+    template: "%s | HEXODES",
   },
   description:
-    "Webcraft Studio creates modern business websites, e-commerce experiences and practical digital solutions. Based in Dubai, UAE.",
-  applicationName: "Webcraft Studio",
+    "HEXODES is a digital studio based in Dubai, UAE, creating high-performance business websites, e-commerce experiences and intelligent digital solutions.",
+  applicationName: "HEXODES",
   keywords: [
+    "HEXODES",
     "Web Design Dubai",
     "Website Development Dubai",
-    "Business Websites",
+    "Business Website Design",
     "E-commerce Development",
     "Next.js Development",
-    "Web Applications",
+    "Custom Web Development",
+    "Digital Studio Dubai",
   ],
   openGraph: {
-    title: "Webcraft Studio | Web Design & Development",
+    title: "HEXODES | Digital Experiences. Built to Perform.",
     description:
-      "Thoughtful design. Useful technology. Digital experiences built around real business needs.",
-    siteName: "Webcraft Studio",
+      "Creative thinking meets intelligent technology. HEXODES builds digital experiences designed to perform.",
+    siteName: "HEXODES",
     locale: "en_AE",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Webcraft Studio | Web Design & Development",
+    title: "HEXODES | Digital Experiences. Built to Perform.",
     description:
-      "Modern websites, e-commerce experiences and digital solutions for businesses.",
+      "High-performance websites, e-commerce experiences and digital solutions for modern businesses.",
   },
   robots: {
     index: true,

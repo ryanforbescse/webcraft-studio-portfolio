@@ -1,16 +1,17 @@
 export const siteConfig = {
-  name: "WEBCRAFT STUDIO",
-  shortName: "WEBCRAFT",
-  tagline: "Designed with purpose. Built for business.",
+  name: "HEXODES",
+  shortName: "HEXODES",
+  tagline: "Digital Experiences. Built to Perform.",
   description:
-    "Creative web design, website development and e-commerce experiences.",
+    "Creative thinking meets intelligent technology. We build high-performance websites, e-commerce experiences and digital solutions.",
   owner: "Ryan Forbes",
   location: "Dubai, UAE",
   email: "",
   whatsapp: "+971522103556",
   domain: "",
   projects: {
-    ceylonSpice: "https://ceylon-spice-co-git-main-ryans-projects-824abf8e.vercel.app",
+    ceylonSpice:
+      "https://ceylon-spice-co-git-main-ryans-projects-824abf8e.vercel.app",
     veyora: "https://veyora-chi.vercel.app/",
     globalTrade: "https://global-trade-network-seven.vercel.app/",
   },
